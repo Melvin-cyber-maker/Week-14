@@ -1,0 +1,110 @@
+* {
+
+    margin: 0;
+
+    padding: 0;
+
+    box-sizing: border-box;
+
+}
+
+
+
+body {
+
+    font-family: Arial, sans-serif;
+
+    background: #f4f4f4;
+
+}
+
+
+
+/* Header */
+
+header {
+
+    background: #333;
+
+    color: #fff;
+
+    padding: 15px;
+
+}
+
+
+
+/* Nav */
+
+nav ul {
+
+    list-style: none;
+
+    display: flex;
+
+    gap: 15px;
+
+}
+
+
+
+nav a {
+
+    color: #fff;
+
+    text-decoration: none;
+
+}
+
+nav li a.active {
+
+}
+
+
+/* Main */
+
+main {
+
+    padding: 20px;
+
+}
+
+
+
+/* Sections */
+
+section {
+
+    background: #fff;
+
+    padding: 15px;
+
+    margin-bottom: 15px;
+
+}
+
+
+
+/* Image */
+
+img {
+
+    margin-top: 10px;
+
+}
+
+
+
+/* Footer */
+
+footer {
+
+    text-align: center;
+
+    background: #333;
+
+    color: #fff;
+
+    padding: 10px;
+
+}
